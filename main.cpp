@@ -1,18 +1,6 @@
 #include <string>
 #include <vector>
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void char_frequency() {
     std::string text = "banana";
     int count = 0;
@@ -20,14 +8,6 @@ void char_frequency() {
         if (text[i] == 'a') count += 1;
     }
     (void)count;
-}
-
-void collect_triples() {
-    std::vector<int> values;
-    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
-    int total = 0;
-    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
-    (void)total;
 }
 
 void geometric_sum() {
@@ -51,17 +31,15 @@ void reverse_text() {
 }
 
 extern "C" int clever_harbor();
-extern "C" void quiet_willow();
-extern "C" void amber_marble();
+extern "C" void ivory_delta();
+extern "C" void silver_signal();
 
 int main() {
-    least_multiple();
     char_frequency();
-    collect_triples();
     geometric_sum();
     sum_range();
     reverse_text();
-    quiet_willow();
-    amber_marble();
+    ivory_delta();
+    silver_signal();
     return clever_harbor();
 }
