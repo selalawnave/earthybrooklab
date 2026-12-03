@@ -37,16 +37,31 @@ void geometric_sum() {
     (void)acc;
 }
 
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
 extern "C" int clever_harbor();
-extern "C" void vivid_harbor();
-extern "C" void placid_marble();
+extern "C" void quiet_willow();
+extern "C" void amber_marble();
 
 int main() {
     least_multiple();
     char_frequency();
     collect_triples();
     geometric_sum();
-    vivid_harbor();
-    placid_marble();
+    sum_range();
+    reverse_text();
+    quiet_willow();
+    amber_marble();
     return clever_harbor();
 }
