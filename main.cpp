@@ -30,16 +30,40 @@ void reverse_text() {
     (void)rev;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
 extern "C" int clever_harbor();
-extern "C" void ivory_delta();
-extern "C" void silver_signal();
+extern "C" void ivory_orbit();
+extern "C" void subtle_thorn();
+extern "C" void eager_orbit();
 
 int main() {
     char_frequency();
     geometric_sum();
     sum_range();
     reverse_text();
-    ivory_delta();
-    silver_signal();
+    least_multiple();
+    collect_triples();
+    ivory_orbit();
+    subtle_thorn();
+    eager_orbit();
     return clever_harbor();
 }
